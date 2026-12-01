@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Advent of Code asks that puzzle inputs not be shared
+input/
+
+# OS / editor
+.DS_Store
+.vscode/
